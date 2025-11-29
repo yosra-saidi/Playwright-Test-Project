@@ -16,6 +16,9 @@ This project is no longer supported. The new project/course has been released. T
 - Product search feature
 - User profile with orders
 - Admin product management
+
+
+
 - Admin user management
 - Admin Order details page
 - Mark orders as delivered option
@@ -125,3 +128,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+## Playwright 
+I used Playwright to test frontdend features (Home page , register and login page ) .It is an open-source framework for end-to-end web application testing and cross-browser automation. Its API supports contemporary rendering engines including Chromium, WebKit, and Firefox. It was created to be a quick, dependable, robust, and evergreen test automation framework.
